@@ -155,6 +155,7 @@ class SearchScreen(
             submitLabel = "FIND",
             submitIcon = LightIcons.SEARCH,
             singleLine = true,
+            autoCapitalize = false, // SDK 0.3.0 capitalizes by default
         )
     }
 }
